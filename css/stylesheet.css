@@ -42,5 +42,8 @@ background-color: #262936;}
     align-items: center;
     transition: 0.3s all;
 }
+
 .social-links a:hover{background-color: #009ad8;
 color: white;}
+
+.navbar-toggler {background-color: #009ad8;}
