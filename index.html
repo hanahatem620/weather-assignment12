@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg p-5">
+  <div class="container">
+    <a class="navbar-brand d-flex" href="#">
+        <img src="img/logo.png" class="w-25" alt="logo image">
+
+        <div class="webName ms-3 text-white">
+            <h1 class="fs-6 mb-0" >Weather</h1>
+            <small class="fs-10">tagline goes here</small>
+        </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+        <li class="nav-item me-3">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#news">News</a>
+        </li>
+
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#liveCameras">live cameras</a>
+        </li>
+
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#photos">Photos</a>
+        </li>
+
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+        
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<header>
+<div class="container">
+
+<div class="input-group mb-3">
+  <input type="text" class="form-control search-input " placeholder="find your location..." >
+  <button class="btn btn-primary" type="submit" id="submit">find</button>
+</div>
+
+</div>
+</header>
+
+<div class="weather" id="home"> 
+    <div class="container">
+<div class="row g-3">
+
+    <div class="col-md-4">
+    <div class="card" id="today">
+  <div class="card-header d-flex justify-content-between ">
+    <h6 class="day">Sunday</h6>
+    <h6 class="date">2 November</h6>
+  </div>
+  <div class="card-body">
+    <h6 class="text-muted location">Cairo</h6>
+    <h1 class="card-title degree">
+        21.4
+        <sup>o</sup>
+        C
+    </h1>
+    <div class="degree-img">
+        <img src="img/122.png" alt="weather">
+    </div>
+    <h6 class="text-primary custom">Overcast</h6>
+    <p class="card-text">
+        <span>
+            <img src="img/icon-umberella.png" alt="umberella icon">
+            20%
+        </span>
+        <span>
+            <img src="img/icon-wind.png" alt="wind icon">
+            18km/h
+        </span>
+        <span>
+            <img src="img/icon-compass.png" alt="compass icon">
+            East
+        </span>
+    </p>
+    
+  </div>
+</div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card forecast-card">
+  <div class="card-header d-flex justify-content-center ">
+   <h6 class="day"> Monday</h6>
+  </div>
+
+   <div class="card-body d-flex flex-column align-items-center">
+    <div class="degree-img">
+        <img src="img/116.png" alt="weather">
+    </div>
+
+    <h1 class="card-title degree">
+        30.1
+        <sup>o</sup>
+        C
+    </h1>
+    <small>22.4
+        <sup>o</sup>
+    </small>
+    <h6 class="text-primary custom p-3">Partly Cloudy </h6>
+
+    
+  </div>
+ 
+    </div>
+
+
+
+</div>
+   
+
+    <div class="col-md-4">
+        <div class="card forecast-card">
+  <div class="card-header d-flex justify-content-center ">
+   <h6 class="day">Tuesday</h6>
+  </div>
+
+   <div class="card-body d-flex flex-column align-items-center">
+    <div class="degree-img">
+        <img src="img/113 (1).png" alt="weather">
+    </div>
+
+    <h1 class="card-title degree">
+        33.5
+        <sup>o</sup>
+        C
+    </h1>
+    <small>21.2
+        <sup>o</sup>
+    </small>
+    <h6 class="text-primary custom p-3">Sunny</h6>
+
+    
+  </div>
+ 
+    </div>
+
+
+
+</div>
+   
+   
+    </div>
+</div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-8">
+                <div class="input-group mb-3">
+                    <input type="email" class="form-control email-input" placeholder="Enter your email to subscribe...">
+                    <button class="btn btn-primary" type="submit" id="Subscribe">Subscribe</button>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="social-links">
+                    <a href="#" class="text-decoration-none">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="text-decoration-none">
+                        <i class="fa-brands fa-square-twitter"></i>
+                    </a>
+
+                    <a href="#" class="text-decoration-none">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                    <a href="#" class="text-decoration-none">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+                </div>
+            </div>
+            <p class="text-white" >Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+
+
+        </div>
+    </div>
+</footer>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

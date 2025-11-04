@@ -1,0 +1,46 @@
+.fs-10{font-size: .625rem;}
+body{background-color: #1e202b;}
+
+nav{background-color: #1E202B;}
+
+.navbar-nav .nav-link.active{padding: .3125rem 1.5625rem;
+    border: .125rem solid #009ad8;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #009ad8;}
+
+.nav-link {color: white;}
+
+.nav-link:hover{padding: .3125rem 1.5625rem;
+    border: .125rem solid #009ad8;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #009ad8;
+transition: 0.3s all;}
+
+header{
+    background-image: url(../img/banner.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position:center;
+    padding: 4.375rem 0 ;
+    /* height: 21.875rem; */
+}
+
+.weather-header{background-color: #fff;}
+
+footer{padding: 3.125rem 0;
+background-color: #262936;}
+
+.social-links a{
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #1e202b;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s all;
+}
+.social-links a:hover{background-color: #009ad8;
+color: white;}
